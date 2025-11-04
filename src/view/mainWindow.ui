@@ -1,0 +1,1113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="windowModality">
+   <enum>Qt::NonModal</enum>
+  </property>
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>500</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>550</width>
+    <height>550</height>
+   </size>
+  </property>
+  <property name="acceptDrops">
+   <bool>false</bool>
+  </property>
+  <property name="windowTitle">
+   <string>Autoclicker Rata</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="resources_autoclicker.qrc">
+    <normaloff>:/Icons/Autoclicker_Icon.ico</normaloff>:/Icons/Autoclicker_Icon.ico</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMenuBar { color: black;}
+background-color: #401F57</string>
+  </property>
+  <property name="iconSize">
+   <size>
+    <width>24</width>
+    <height>24</height>
+   </size>
+  </property>
+  <property name="animated">
+   <bool>true</bool>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true"> background-color: #401F57;</string>
+   </property>
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QScrollArea" name="scrollArea">
+      <property name="maximumSize">
+       <size>
+        <width>500</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">/*VERTICAL SCROLLBAR*/
+QScrollBar:vertical{
+	border:none;
+	background: rgb(59,59,90);
+	width: 14px;
+	margin: 15px 0 15px 0;
+	border-radius: 0px;
+}
+
+/*HANDLE BAR VERTICAL*/
+QScrollBar:handle:vertical{
+	background: rgb(80,80,122);
+	min-height: 30px;
+	border-radius: 7px;
+}
+QScrollBar:handle:vertical:hover{
+	background-color: rgb(170, 170, 127);
+}
+QScrollBar:handle:vertical:pressed{
+	background-color: rgb(85, 85, 0);
+}
+
+/*BUTTON TOP SCROLLBAR*/
+QScrollbar::sub-line:vertical{
+	border: none;
+	background: rgb(59,59,90);
+	height: 15px;
+	border-top-left-radius: 7px;
+	border-top-right-radius: 7px;
+	subcontrol-position: top;
+	subcontrol-origin: margin;
+}
+QScrollbar::sub-line:vertical:hover{
+	background-color: rgb(170, 170, 127);
+}
+QScrollbar::sub-line:vertical:pressed{
+	background-color: rgb(85, 85, 0);
+}
+
+
+</string>
+      </property>
+      <property name="widgetResizable">
+       <bool>true</bool>
+      </property>
+      <widget class="QWidget" name="scrollAreaWidgetContents_2">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>466</width>
+         <height>618</height>
+        </rect>
+       </property>
+       <layout class="QVBoxLayout" name="verticalLayout_2">
+        <item>
+         <widget class="QFrame" name="frame">
+          <property name="minimumSize">
+           <size>
+            <width>400</width>
+            <height>600</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QFrame {
+    background-color: #401F57;
+}
+</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <widget class="QStackedWidget" name="stackedWidget">
+           <property name="geometry">
+            <rect>
+             <x>10</x>
+             <y>10</y>
+             <width>391</width>
+             <height>481</height>
+            </rect>
+           </property>
+           <property name="autoFillBackground">
+            <bool>false</bool>
+           </property>
+           <property name="frameShape">
+            <enum>QFrame::NoFrame</enum>
+           </property>
+           <property name="lineWidth">
+            <number>1</number>
+           </property>
+           <property name="midLineWidth">
+            <number>0</number>
+           </property>
+           <property name="currentIndex">
+            <number>1</number>
+           </property>
+           <widget class="QWidget" name="page2StackedWidget">
+            <widget class="QGroupBox" name="groupBoxAcercaDe">
+             <property name="geometry">
+              <rect>
+               <x>10</x>
+               <y>30</y>
+               <width>371</width>
+               <height>221</height>
+              </rect>
+             </property>
+             <property name="autoFillBackground">
+              <bool>false</bool>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QGroupBox { border: 0; }</string>
+             </property>
+             <property name="title">
+              <string/>
+             </property>
+             <widget class="QLabel" name="label_4">
+              <property name="geometry">
+               <rect>
+                <x>0</x>
+                <y>30</y>
+                <width>71</width>
+                <height>21</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>10</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: rgb(255, 255, 255);</string>
+              </property>
+              <property name="text">
+               <string>Autor</string>
+              </property>
+             </widget>
+             <widget class="QLabel" name="label_6">
+              <property name="geometry">
+               <rect>
+                <x>10</x>
+                <y>60</y>
+                <width>111</width>
+                <height>21</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>10</pointsize>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: rgb(255, 255, 255)</string>
+              </property>
+              <property name="text">
+               <string> josueelpapi123</string>
+              </property>
+             </widget>
+             <widget class="QLabel" name="label_7">
+              <property name="geometry">
+               <rect>
+                <x>0</x>
+                <y>190</y>
+                <width>101</width>
+                <height>21</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>10</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: red;</string>
+              </property>
+              <property name="text">
+               <string>Advertencia</string>
+              </property>
+             </widget>
+             <widget class="QLabel" name="labelRATA">
+              <property name="geometry">
+               <rect>
+                <x>120</x>
+                <y>0</y>
+                <width>241</width>
+                <height>221</height>
+               </rect>
+              </property>
+              <property name="text">
+               <string/>
+              </property>
+              <property name="pixmap">
+               <pixmap resource="resources_autoclicker.qrc">:/Images/ratatuil.png</pixmap>
+              </property>
+              <property name="scaledContents">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </widget>
+            <widget class="QLabel" name="label_5">
+             <property name="geometry">
+              <rect>
+               <x>20</x>
+               <y>250</y>
+               <width>331</width>
+               <height>61</height>
+              </rect>
+             </property>
+             <property name="font">
+              <font>
+               <pointsize>8</pointsize>
+               <italic>false</italic>
+               <bold>false</bold>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">color: rgb(255, 255, 255);
+font: 8pt;</string>
+             </property>
+             <property name="text">
+              <string>Cualquier uso fuera de las políticas y/o reglas 
+de otros programas, queda bajo la responsabilidad del usuario.</string>
+             </property>
+            </widget>
+           </widget>
+           <widget class="QWidget" name="page1StackedWidget">
+            <widget class="QGroupBox" name="groupBox1">
+             <property name="geometry">
+              <rect>
+               <x>0</x>
+               <y>30</y>
+               <width>391</width>
+               <height>211</height>
+              </rect>
+             </property>
+             <property name="autoFillBackground">
+              <bool>false</bool>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QGroupBox { border: 0; }
+</string>
+             </property>
+             <property name="title">
+              <string/>
+             </property>
+             <widget class="QLabel" name="labelIntervalo1">
+              <property name="geometry">
+               <rect>
+                <x>29</x>
+                <y>50</y>
+                <width>231</width>
+                <height>21</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>10</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: #efeaff;
+font-weight: 525;</string>
+              </property>
+              <property name="text">
+               <string>Intervalo de repetición (sugerido 0.03):</string>
+              </property>
+             </widget>
+             <widget class="QDoubleSpinBox" name="doubleSpinBoxInterval">
+              <property name="geometry">
+               <rect>
+                <x>263</x>
+                <y>50</y>
+                <width>62</width>
+                <height>22</height>
+               </rect>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">font: 10pt &quot;Segoe UI&quot;;
+background-color: #f9f5fe;</string>
+              </property>
+              <property name="buttonSymbols">
+               <enum>QAbstractSpinBox::UpDownArrows</enum>
+              </property>
+              <property name="accelerated">
+               <bool>false</bool>
+              </property>
+              <property name="showGroupSeparator" stdset="0">
+               <bool>false</bool>
+              </property>
+              <property name="decimals">
+               <number>3</number>
+              </property>
+              <property name="maximum">
+               <double>10.000000000000000</double>
+              </property>
+              <property name="singleStep">
+               <double>1.000000000000000</double>
+              </property>
+              <property name="stepType">
+               <enum>QAbstractSpinBox::AdaptiveDecimalStepType</enum>
+              </property>
+              <property name="value">
+               <double>0.030000000000000</double>
+              </property>
+             </widget>
+             <widget class="QLabel" name="label_3">
+              <property name="geometry">
+               <rect>
+                <x>329</x>
+                <y>50</y>
+                <width>31</width>
+                <height>21</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>10</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: #efeaff;
+font-weight: 525;</string>
+              </property>
+              <property name="text">
+               <string>seg</string>
+              </property>
+             </widget>
+             <widget class="QLabel" name="labelActivacion1">
+              <property name="geometry">
+               <rect>
+                <x>29</x>
+                <y>100</y>
+                <width>121</width>
+                <height>20</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>10</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: #efeaff;
+font-weight: 525;</string>
+              </property>
+              <property name="text">
+               <string>Tecla de activación:</string>
+              </property>
+             </widget>
+             <widget class="QComboBox" name="comboBoxKey">
+              <property name="geometry">
+               <rect>
+                <x>149</x>
+                <y>100</y>
+                <width>111</width>
+                <height>22</height>
+               </rect>
+              </property>
+              <property name="focusPolicy">
+               <enum>Qt::NoFocus</enum>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">font: 10pt &quot;Segoe UI&quot;;
+background-color: #f9f5fe;</string>
+              </property>
+              <property name="currentIndex">
+               <number>1</number>
+              </property>
+              <item>
+               <property name="text">
+                <string>H</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>Button.middle</string>
+               </property>
+              </item>
+             </widget>
+             <widget class="QPushButton" name="pushButtonDetectarTeclaActivacion">
+              <property name="geometry">
+               <rect>
+                <x>273</x>
+                <y>87</y>
+                <width>71</width>
+                <height>41</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <family>Segoe UI</family>
+                <pointsize>9</pointsize>
+                <italic>false</italic>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="cursor">
+               <cursorShape>PointingHandCursor</cursorShape>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">background-color: #813cbd;
+color: white;
+border-radius: 10px;
+font: 600 9pt &quot;Segoe UI&quot;;
+
+</string>
+              </property>
+              <property name="text">
+               <string>Detectar 
+tecla</string>
+              </property>
+             </widget>
+             <widget class="QLabel" name="labelRepetir1">
+              <property name="geometry">
+               <rect>
+                <x>29</x>
+                <y>160</y>
+                <width>91</width>
+                <height>20</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>10</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: #efeaff;
+font-weight: 525;</string>
+              </property>
+              <property name="text">
+               <string>Tecla a repetir:</string>
+              </property>
+             </widget>
+             <widget class="QComboBox" name="comboBoxRepeatKey">
+              <property name="geometry">
+               <rect>
+                <x>130</x>
+                <y>160</y>
+                <width>111</width>
+                <height>25</height>
+               </rect>
+              </property>
+              <property name="focusPolicy">
+               <enum>Qt::NoFocus</enum>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">font: 10pt &quot;Segoe UI&quot;;
+background-color: #f9f5fe;</string>
+              </property>
+              <property name="currentIndex">
+               <number>0</number>
+              </property>
+              <item>
+               <property name="text">
+                <string>Button.left</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>KEY.SHIFT</string>
+               </property>
+              </item>
+             </widget>
+             <widget class="Line" name="line">
+              <property name="geometry">
+               <rect>
+                <x>-10</x>
+                <y>30</y>
+                <width>391</width>
+                <height>16</height>
+               </rect>
+              </property>
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+             </widget>
+             <widget class="QLabel" name="labelTitulo1">
+              <property name="geometry">
+               <rect>
+                <x>1</x>
+                <y>10</y>
+                <width>111</width>
+                <height>21</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>12</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: white;
+font-weight: 525;</string>
+              </property>
+              <property name="text">
+               <string>Autoclicker 1</string>
+              </property>
+             </widget>
+             <widget class="Line" name="line_3">
+              <property name="geometry">
+               <rect>
+                <x>0</x>
+                <y>200</y>
+                <width>380</width>
+                <height>3</height>
+               </rect>
+              </property>
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+             </widget>
+            </widget>
+            <widget class="QGroupBox" name="groupBoxEmpezarPausar">
+             <property name="geometry">
+              <rect>
+               <x>110</x>
+               <y>430</y>
+               <width>161</width>
+               <height>51</height>
+              </rect>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QGroupBox { border: 0; }</string>
+             </property>
+             <property name="title">
+              <string/>
+             </property>
+             <widget class="QGroupBox" name="groupBox_4">
+              <property name="geometry">
+               <rect>
+                <x>270</x>
+                <y>90</y>
+                <width>321</width>
+                <height>91</height>
+               </rect>
+              </property>
+              <property name="title">
+               <string/>
+              </property>
+              <widget class="QLabel" name="label_10">
+               <property name="geometry">
+                <rect>
+                 <x>10</x>
+                 <y>10</y>
+                 <width>191</width>
+                 <height>21</height>
+                </rect>
+               </property>
+               <property name="font">
+                <font>
+                 <pointsize>10</pointsize>
+                </font>
+               </property>
+               <property name="text">
+                <string>Intervalo de click  (sugerido 0.05):</string>
+               </property>
+              </widget>
+              <widget class="QDoubleSpinBox" name="doubleSpinBox_4">
+               <property name="geometry">
+                <rect>
+                 <x>210</x>
+                 <y>10</y>
+                 <width>62</width>
+                 <height>22</height>
+                </rect>
+               </property>
+               <property name="buttonSymbols">
+                <enum>QAbstractSpinBox::UpDownArrows</enum>
+               </property>
+               <property name="accelerated">
+                <bool>false</bool>
+               </property>
+               <property name="showGroupSeparator" stdset="0">
+                <bool>false</bool>
+               </property>
+               <property name="stepType">
+                <enum>QAbstractSpinBox::AdaptiveDecimalStepType</enum>
+               </property>
+              </widget>
+              <widget class="QLabel" name="label_11">
+               <property name="geometry">
+                <rect>
+                 <x>280</x>
+                 <y>10</y>
+                 <width>31</width>
+                 <height>21</height>
+                </rect>
+               </property>
+               <property name="font">
+                <font>
+                 <pointsize>10</pointsize>
+                </font>
+               </property>
+               <property name="text">
+                <string>seg</string>
+               </property>
+              </widget>
+              <widget class="QLabel" name="label_12">
+               <property name="geometry">
+                <rect>
+                 <x>10</x>
+                 <y>50</y>
+                 <width>121</width>
+                 <height>20</height>
+                </rect>
+               </property>
+               <property name="font">
+                <font>
+                 <pointsize>10</pointsize>
+                </font>
+               </property>
+               <property name="text">
+                <string>Tecla de activación:</string>
+               </property>
+              </widget>
+              <widget class="QPushButton" name="pushButton_4">
+               <property name="geometry">
+                <rect>
+                 <x>230</x>
+                 <y>40</y>
+                 <width>61</width>
+                 <height>41</height>
+                </rect>
+               </property>
+               <property name="text">
+                <string>Detectar 
+tecla</string>
+               </property>
+              </widget>
+             </widget>
+            </widget>
+            <widget class="QGroupBox" name="groupBox2">
+             <property name="geometry">
+              <rect>
+               <x>0</x>
+               <y>240</y>
+               <width>391</width>
+               <height>211</height>
+              </rect>
+             </property>
+             <property name="autoFillBackground">
+              <bool>false</bool>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QGroupBox { border: 0; }
+</string>
+             </property>
+             <property name="title">
+              <string/>
+             </property>
+             <widget class="QLabel" name="labelIntervalo2">
+              <property name="geometry">
+               <rect>
+                <x>29</x>
+                <y>50</y>
+                <width>231</width>
+                <height>21</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>10</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: #efeaff;
+font-weight: 525;</string>
+              </property>
+              <property name="text">
+               <string>Intervalo de repetición (sugerido 0.03):</string>
+              </property>
+             </widget>
+             <widget class="QDoubleSpinBox" name="doubleSpinBoxInterval_2">
+              <property name="geometry">
+               <rect>
+                <x>263</x>
+                <y>50</y>
+                <width>62</width>
+                <height>22</height>
+               </rect>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">font: 10pt &quot;Segoe UI&quot;;
+background-color: #f9f5fe;</string>
+              </property>
+              <property name="buttonSymbols">
+               <enum>QAbstractSpinBox::UpDownArrows</enum>
+              </property>
+              <property name="accelerated">
+               <bool>false</bool>
+              </property>
+              <property name="showGroupSeparator" stdset="0">
+               <bool>false</bool>
+              </property>
+              <property name="decimals">
+               <number>3</number>
+              </property>
+              <property name="maximum">
+               <double>10.000000000000000</double>
+              </property>
+              <property name="singleStep">
+               <double>1.000000000000000</double>
+              </property>
+              <property name="stepType">
+               <enum>QAbstractSpinBox::AdaptiveDecimalStepType</enum>
+              </property>
+              <property name="value">
+               <double>0.030000000000000</double>
+              </property>
+             </widget>
+             <widget class="QLabel" name="label_14">
+              <property name="geometry">
+               <rect>
+                <x>329</x>
+                <y>50</y>
+                <width>31</width>
+                <height>21</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>10</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: #efeaff;
+font-weight: 525;</string>
+              </property>
+              <property name="text">
+               <string>seg</string>
+              </property>
+             </widget>
+             <widget class="QLabel" name="labelActivacion2">
+              <property name="geometry">
+               <rect>
+                <x>29</x>
+                <y>100</y>
+                <width>121</width>
+                <height>20</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>10</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: #efeaff;
+font-weight: 525;</string>
+              </property>
+              <property name="text">
+               <string>Tecla de activación:</string>
+              </property>
+             </widget>
+             <widget class="QComboBox" name="comboBoxKey_2">
+              <property name="geometry">
+               <rect>
+                <x>149</x>
+                <y>100</y>
+                <width>111</width>
+                <height>22</height>
+               </rect>
+              </property>
+              <property name="focusPolicy">
+               <enum>Qt::NoFocus</enum>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">font: 10pt &quot;Segoe UI&quot;;
+background-color: #f9f5fe;</string>
+              </property>
+              <property name="currentIndex">
+               <number>0</number>
+              </property>
+              <item>
+               <property name="text">
+                <string>Y</string>
+               </property>
+              </item>
+             </widget>
+             <widget class="QLabel" name="labelRepetir2">
+              <property name="geometry">
+               <rect>
+                <x>29</x>
+                <y>160</y>
+                <width>91</width>
+                <height>20</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>10</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: #efeaff;
+font-weight: 525;</string>
+              </property>
+              <property name="text">
+               <string>Tecla a repetir:</string>
+              </property>
+             </widget>
+             <widget class="QComboBox" name="comboBoxRepeatKey_2">
+              <property name="geometry">
+               <rect>
+                <x>130</x>
+                <y>160</y>
+                <width>111</width>
+                <height>25</height>
+               </rect>
+              </property>
+              <property name="focusPolicy">
+               <enum>Qt::NoFocus</enum>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">font: 10pt &quot;Segoe UI&quot;;
+background-color: #f9f5fe;</string>
+              </property>
+              <property name="currentIndex">
+               <number>0</number>
+              </property>
+              <item>
+               <property name="text">
+                <string>Button.right</string>
+               </property>
+              </item>
+             </widget>
+             <widget class="Line" name="line_2">
+              <property name="geometry">
+               <rect>
+                <x>-10</x>
+                <y>32</y>
+                <width>391</width>
+                <height>16</height>
+               </rect>
+              </property>
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+             </widget>
+             <widget class="QLabel" name="labelTitulo2">
+              <property name="geometry">
+               <rect>
+                <x>1</x>
+                <y>10</y>
+                <width>111</width>
+                <height>21</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <pointsize>12</pointsize>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: white;
+font-weight: 525;</string>
+              </property>
+              <property name="text">
+               <string>Autoclicker 2</string>
+              </property>
+             </widget>
+             <widget class="QPushButton" name="pushButtonDetectarTeclaActivacion2">
+              <property name="geometry">
+               <rect>
+                <x>270</x>
+                <y>90</y>
+                <width>71</width>
+                <height>41</height>
+               </rect>
+              </property>
+              <property name="font">
+               <font>
+                <family>Segoe UI</family>
+                <pointsize>9</pointsize>
+                <italic>false</italic>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="cursor">
+               <cursorShape>PointingHandCursor</cursorShape>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">background-color: #813cbd;
+color: white;
+border-radius: 10px;
+font: 600 9pt &quot;Segoe UI&quot;;
+
+</string>
+              </property>
+              <property name="text">
+               <string>Detectar 
+tecla</string>
+              </property>
+             </widget>
+            </widget>
+            <widget class="QLabel" name="labelAgregarAutoclicker">
+             <property name="geometry">
+              <rect>
+               <x>340</x>
+               <y>1</y>
+               <width>31</width>
+               <height>31</height>
+              </rect>
+             </property>
+             <property name="cursor">
+              <cursorShape>PointingHandCursor</cursorShape>
+             </property>
+             <property name="mouseTracking">
+              <bool>true</bool>
+             </property>
+             <property name="text">
+              <string/>
+             </property>
+             <property name="pixmap">
+              <pixmap resource="resources_autoclicker.qrc">:/Images/add.ico</pixmap>
+             </property>
+             <property name="scaledContents">
+              <bool>true</bool>
+             </property>
+            </widget>
+            <widget class="QPushButton" name="pushButtonAgregarAutoclicker">
+             <property name="geometry">
+              <rect>
+               <x>210</x>
+               <y>7</y>
+               <width>121</width>
+               <height>21</height>
+              </rect>
+             </property>
+             <property name="font">
+              <font>
+               <family>Segoe UI</family>
+               <pointsize>9</pointsize>
+               <italic>true</italic>
+               <bold>true</bold>
+              </font>
+             </property>
+             <property name="cursor">
+              <cursorShape>PointingHandCursor</cursorShape>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">background-color: rgb(85, 170, 127);
+color: white;
+border-radius: 10px;
+font: 600 italic 9pt &quot;Segoe UI&quot;;
+
+</string>
+             </property>
+             <property name="text">
+              <string>Agregar autoclicker</string>
+             </property>
+            </widget>
+           </widget>
+          </widget>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>500</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="defaultUp">
+    <bool>false</bool>
+   </property>
+   <property name="nativeMenuBar">
+    <bool>true</bool>
+   </property>
+   <widget class="QMenu" name="menuInicio">
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+     </font>
+    </property>
+    <property name="tearOffEnabled">
+     <bool>false</bool>
+    </property>
+    <property name="title">
+     <string>Menú</string>
+    </property>
+    <property name="separatorsCollapsible">
+     <bool>false</bool>
+    </property>
+    <property name="toolTipsVisible">
+     <bool>false</bool>
+    </property>
+    <addaction name="actionInicio"/>
+    <addaction name="separator"/>
+    <addaction name="actionAcercaDe"/>
+   </widget>
+   <addaction name="menuInicio"/>
+  </widget>
+  <action name="actionInicio">
+   <property name="checkable">
+    <bool>false</bool>
+   </property>
+   <property name="checked">
+    <bool>false</bool>
+   </property>
+   <property name="text">
+    <string>Inicio</string>
+   </property>
+   <property name="shortcutContext">
+    <enum>Qt::WindowShortcut</enum>
+   </property>
+  </action>
+  <action name="actionAcercaDe">
+   <property name="text">
+    <string>Acerca de</string>
+   </property>
+  </action>
+ </widget>
+ <resources>
+  <include location="resources_autoclicker.qrc"/>
+ </resources>
+ <connections/>
+</ui>
